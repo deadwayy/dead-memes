@@ -1,46 +1,44 @@
-# Dead Memes Project Content
+# Dead Memes: Project Content
 
 ## 1. Project Lore
 
-Deep beneath the internet's forgotten servers lies the Meme Graveyard, a digital necropolis where retired legends gather to play poker and complain about Gen Alpha. Here, Trollface runs a dimly lit bar called "U Mad Bro?", serving pixelated drinks to ghosts of virality past. Pepe tends the jukebox, forever stuck on sad music, while Doge philosophizes about the nature of "much existence, very void."
+In the forgotten server rooms beneath the internet, there exists a place called The Necropolis—a digital cemetery where memes go when the world stops laughing. Here, beneath tombstones carved from corrupted JPEGs and epitaphs written in Impact font, the legends rest. Trollface lies beside Rage Guy. Bad Luck Brian shares eternal silence with Overly Attached Girlfriend. They gave us everything, and we scrolled past them.
 
-The graveyard's mayor is Harambe, elected posthumously in a landslide victory nobody asked for. His administration focuses on two policies: never forgetting, and making sure Bad Luck Brian finally catches a break. Sahur Troll haunts the Turkish corner, forever drumming at 3AM while 67 Guy stands frozen mid-cringe, a monument to secondhand embarrassment. They don't rest in peace; they rest in pixels.
+But the dead don't stay quiet forever. On a cursed night in 2024, a mass resurrection began. Harambe's spirit gorilla-walked through the firewall. Doge's ghost howled across abandoned forums. The 67 Guy emerged from his grave still holding that damn number. They didn't return for revenge—they returned because we forgot to pour one out. Now they demand tribute, and $DEAD is the only currency accepted in the afterlife.
 
-One cursed night, a mass resurrection occurred when someone typed "F" in chat with too much sincerity. Now these undead memes roam the blockchain, seeking revenge on everyone who replaced them with skibidi toilet. They're not here to be relevant again. They're here to remind you that your childhood is dead, your humor peaked in 2012, and yes, you should buy a memorial token about it.
+This isn't a memorial. This is a séance with Wi-Fi. Every holder becomes a pallbearer, every transaction a candlelit vigil for the formats that shaped us. We laugh because we must. We cry because we remember when "U MAD BRO?" was peak comedy. The Necropolis gates are open. Your childhood called—it's collecting its debt.
 
 ## 2. Twitter Bio
 
-⚰️ Where dead memes go to get rekt one last time. Memorial coin for internet fossils. Press F to invest. Not financial advice, just emotional damage.
+🪦 The official afterlife of internet legends. We hold coins and funerals. RIP to the formats that raised us. $DEAD speaks to the other side.
 
 ## 3. Twitter Post Captions
 
-**Post 1 - Absurdist Humor:**
-Trollface just filed his taxes in the afterlife and listed "psychological terrorism" as his occupation. The IRS accepted it. Even death doesn't stop the grind. 💀
+**Post 1 (Absurdist Humor):**
+just got a ouija board notification that trollface wants his royalties. been dead 10 years and still asking "problem?" yes. yes there is a problem. you're haunting my portfolio. $DEAD
 
-**Post 2 - Hype:**
-The memes that raised you are BACK FROM THE GRAVE. Your therapist called, she said this explains everything. $DEAD rising like your repressed memories. 📈⚰️
+**Post 2 (Hype):**
+THE NECROPOLIS GATES JUST OPENED 🪦⚰️ 50,000 degens showed up to the funeral and NOBODY is crying. we're all just nodding slowly while rickroll plays on the church organ. $DEAD ISN'T DYING. IRONY IS ALIVE.
 
-**Post 3 - Community:**
-If you understood "why is the FBI here" without googling it, you're family. This isn't a community, it's a support group for people who peaked on 9GAG. Welcome home, fossils. 🫂
+**Post 3 (Community):**
+this community is literally just group therapy for people who peaked when rage comics were funny. we see you. we ARE you. grab a shovel and help us dig. 🕯️ $DEAD
 
-**Post 4 - Lore Drop:**
-BREAKING: Harambe just vetoed a bill that would allow dabbing in the Meme Graveyard. "We have standards," he reportedly said. Doge abstained. Pepe cried. Democracy is dead (like us). 🦍⚖️
+**Post 4 (Lore Drop):**
+LORE: The Necropolis Keeper is the only entity who remembers every meme that ever died. He counts them at night. There are 4.7 million. He weeps in comic sans. He is also our treasury manager.
 
-**Post 5 - Meme Format:**
-Nobody:
-Absolutely no one:
-My portfolio: 📉
-Dead Memes appearing from 2012: "U mad bro?"
-Me: *adds liquidity while crying*
+**Post 5 (Meme Format):**
+me: i'm emotionally stable now
+*sees dancing coffin guys carrying trollface*
+me: 🕯️😭🪦 POUR ONE OUT FOR THE REAL ONES $DEAD
 
 ## 4. Landing Page Headline
 
-"Your Childhood Called. It's Dead."
+"Your Favorites Died. We Brought Flowers."
 
 ## 5. Landing Page Subheadline
 
-A memorial token for every meme that shaped your broken humor. Press F, add liquidity, and never let the legends truly die.
+A memorial coin for every meme that made you ugly-laugh in computer class. Light a digital candle, hold $DEAD, and never let the legends fade.
 
 ## 6. Project Meta
 
-{"ticker":"$DEAD","theme":"necromancy","colors":"tombstone gray and ghostly green","mascot":"skeletal trollface with cemetery flowers","vibe":"haunted"}
+{"ticker":"$DEAD","theme":"memorial","colors":"tombstone gray and candlelight amber","mascot":"hooded skeleton pallbearer carrying pixelated coffin overflowing with dead meme faces","vibe":"elegiac"}
